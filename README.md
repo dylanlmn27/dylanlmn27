@@ -1,4 +1,4 @@
-# Dylan Lemoine
+<img src="./banniere.jpg" width="100%" alt="Dylan Lemoine">
 
 **Graphiste, brodeur et développeur web à Rouen**
 
